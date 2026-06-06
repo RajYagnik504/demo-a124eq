@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .hero {
+            background-image: linear-gradient(to bottom, #f0f0f0, #cccccc);
+            padding: 100px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 50px;
+        }
+        .service {
+            background-color: #f0f0f0;
+            margin: 20px;
+            padding: 20px;
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        .service h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .contact {
+            background-color: #f0f0f0;
+            padding: 50px;
+            text-align: center;
+        }
+        .contact h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>Business Website</h1>
+        <p>Located at: <span id="location"></span></p>
+        <p>Phone: <span id="phone"></span></p>
+        <script>
+            document.getElementById("location").innerHTML = "No location provided";
+            document.getElementById("phone").innerHTML = "No phone provided";
+        </script>
+    </div>
+    <div class="services">
+        <div class="service">
+            <h2>Service 1</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.</p>
+        </div>
+        <div class="service">
+            <h2>Service 2</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.</p>
+        </div>
+        <div class="service">
+            <h2>Service 3</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet nulla auctor, vestibulum magna sed, convallis ex.</p>
+        </div>
+    </div>
+    <div class="contact">
+        <h2>Contact Us</h2>
+        <p>Get in touch with us at <span id="phone2"></span> or visit us at <span id="location2"></span></p>
+        <script>
+            document.getElementById("location2").innerHTML = "No location provided";
+            document.getElementById("phone2").innerHTML = "No phone provided";
+        </script>
+    </div>
+</body>
+</html>
